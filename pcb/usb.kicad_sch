@@ -3572,7 +3572,7 @@
 				)
 			)
 		)
-		(property "Value" ""
+		(property "Value" "UC23-0B16F00P11"
 			(at 78.105 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3582,7 +3582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "EasyEDA_Lib:USB-C-SMD_TYPE-C-6PIN-2MD-073"
+		(property "Footprint" "USB:UC23-0B16F00P11_USB1"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3593,7 +3593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/TYPE-C%252016PIN%25202MD(073)/2901843.html"
+		(property "Datasheet" "https://item.szlcsc.com/38663640.html"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3604,7 +3604,7 @@
 				)
 			)
 		)
-		(property "Description" "Connector Type:Type-C Protocol Standard:- Gender:Female Mounting Type:Surface Mount, Right Angle Number of Contacts:16P Number of Ports:1 Current Rating-Power:3A Voltage Rating:5V Connect-Disconnect Life:10,000 Cycles Supplementary Features:- Center Heigh"
+		(property "Description" "USB Type-C 16P right angle through hole"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3615,7 +3615,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "TYPE-C 16PIN 2MD(073)"
+		(property "Manufacturer Part" "UC23-0B16F00P11"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3626,7 +3626,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN(首韩)"
+		(property "Manufacturer" "BXCONN"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3637,7 +3637,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C2765186"
+		(property "Supplier Part" "C36936564"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -3670,7 +3670,7 @@
 				)
 			)
 		)
-		(property "Supplier Part URL" "https://www.lcsc.com/product-detail/C2765186.html"
+		(property "Supplier Part URL" "https://item.szlcsc.com/38663640.html"
 			(at 78.74 44.45 0)
 			(hide yes)
 			(show_name no)

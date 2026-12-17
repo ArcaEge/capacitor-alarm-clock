@@ -1,3 +1,4 @@
 (fp_lib_table
   (lib (name "EasyEDA_Lib")(type "EasyEDA / JLCEDA Pro")(uri "${KIPRJMOD}/EasyEDA_Lib/EasyEDA_Lib.elibz")(options "")(descr ""))
+ (lib (name "USB")(type "KiCad")(uri "${KIPRJMOD}/USB.pretty")(options "")(descr ""))
 )
